@@ -35,7 +35,9 @@ npm-stats-viz is a project that visualizes npm package download statistics. It u
   "end": "2024-06-23",
   "package": "string-utils-basic"
 }
-###Technologies Used
+```
+
+##Technologies Used
 - Docker + NGINX: Containerization and serving of the static files.
 - React + TypeScript + Vite: Front-end development framework and build tool.
 - gh-pages: Deployment tool for hosting on GitHub Pages.
